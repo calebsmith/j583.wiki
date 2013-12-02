@@ -6,8 +6,9 @@ Steven King is an assistant professor of multimedia and interactive journalism a
 
 
 University of North Carolina Chapel Hill
-steven.king@unc.edu | email
-919-360-8907 | cell
+
+* steven.king@unc.edu | email
+* 919-360-8907 | cell
 
 [@steven_king](https://twitter.com/steven_king) | Twitter
 

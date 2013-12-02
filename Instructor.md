@@ -9,8 +9,7 @@ University of North Carolina Chapel Hill
 steven.king@unc.edu | email
 919-360-8907 | cell
 
-@steven_king | Twitter
-steven_king | About.me
-steven-king | GitHub
-steven-king.tumblr.com | Tumblr
-CujoPhoto | Flickr
+[@steven_king](https://twitter.com/steven_king) | Twitter
+
+[steven-king](https://github.com/steven-king) | GitHub
+[steven-king.tumblr.com](http://steven-king.tumblr.com) | Tumblr

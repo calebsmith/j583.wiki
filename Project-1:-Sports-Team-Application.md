@@ -20,17 +20,17 @@ http://www.goheels.com/SportSelect.dbml?SITE=UNC&DB_OEM_ID=3350&SPID=12965&SPSID
 
 ### Requirements:
 
-### Page design and user experience should be strong, clean and easy to use.
-### All pages should have global and consistent navigation.
-### Homepage should look inviting and use images, numbers, and good design.
-### Team page should have a large photo or graphic and a clean and beautiful table display of the players and coaches. Include some stats or info for each player on this page.
-### Player page should include personal information as well as a photo served by your application
-### Must use Twitter Bootstrap or Twitter Bootstrap minus BS
-### Must include at least 1 imported app (encourage more)
-### Code will be turned in via GitHub
-### Application will be deployed on Heroku, UNC Hosting or Webfaction (TBD)
-### Leave Debug =True for grading purposes
-###  
+Page design and user experience should be strong, clean and easy to use.
+All pages should have global and consistent navigation.
+Homepage should look inviting and use images, numbers, and good design.
+Team page should have a large photo or graphic and a clean and beautiful table display of the players and coaches. Include some stats or info for each player on this page.
+Player page should include personal information as well as a photo served by your application
+Must use Twitter Bootstrap 
+Must include at least 1 imported app (encourage more)
+Code will be turned in via GitHub
+Application will be deployed on Heroku, UNC Hosting or Webfaction (TBD)
+Leave Debug =True for grading purposes
+
 
 ### Grading
 

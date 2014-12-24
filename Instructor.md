@@ -1,16 +1,10 @@
-# Steven King
-![Steven King UNC](http://steventking.com/images_ready/steven_king_washingtonpost_unc.jpg)
+# Caleb Smith
+![Caleb Smith](https://avatars0.githubusercontent.com/u/852861?v=3&s=240)
 
+Caleb Smith is lead instructor at the Astro Code School and developer at Caktus Consulting Group. He began programming text games and RPG's using BASIC in his youth. These days, he enjoys programming web applications with Python, Django, and JavaScript and mentoring new programmers in The Triangle.
 
-Steven King is an assistant professor of multimedia and interactive journalism at The University of North Carolina Chapel Hill. He is an award-winning journalist and former Editor of Innovations and Director of Video for The Washington Post. Steven is a Christian husband and father living in Chapel, Hill, N.C.
+* caleb.smithnc@gmail.com | email
 
+* [@calebsmithnc](https://twitter.com/CalebSmithNC) | Twitter
 
-University of North Carolina Chapel Hill
-
-* steven.king@unc.edu | email
-* 919-360-8907 | cell
-
-[@steven_king](https://twitter.com/steven_king) | Twitter
-
-[steven-king](https://github.com/steven-king) | GitHub
-[steven-king.tumblr.com](http://steven-king.tumblr.com) | Tumblr
+* [calebsmith on GitHub](https://github.com/calebsmith) | GitHub

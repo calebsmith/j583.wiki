@@ -2,15 +2,14 @@ Interactive data-driven applications and presentations are vital to this new era
 
 ### Course Description:
 
-This curse will expand on the knowledge and skills learned in J586 and multimedia design by increasing your ability to develop and present media and information. You will learn more advanced CSS andf JavaScript but the mostly be working in Django, a python based database framework.
+This course will expand on the knowledge and skills learned in J586 and multimedia design by increasing your ability to develop and present media and information. You will learn more advanced CSS and JavaScript but will mostly be working with Django, a python based web framework for making dynamic web sites that use a database.
 
 Producing effective interactive projects requires extensive and detailed skill sets, including:
 
-expertise in responsive layout  and web design using html, CSS,  and JavaScript
-understanding of how to find, analyze and present data
-effective use of photography, graphics, artwork, audio, video and the written word
-solid, ethical journalistic decision-making
-Policies
+* Expertise in responsive layout and web design using html, CSS, and JavaScript
+* Understanding of how to find, analyze and present data
+* Effective use of photography, graphics, artwork, audio, video and the written word
+* Solid, ethical journalistic decision-making policies
 
 Attendance is required, participation is expected and deadlines are absolute. Each student will be allowed one unexcused absence. After the first unexcused absence, each additional absence will result in a 2% reduction in the student’s final grade. All assignments are due at 8:00 a.m. on the specified dates unless otherwise specified.
 NO LATE ASSIGNMENTS WILL BE ACCEPTED unless special arrangements are made prior to the due date.
@@ -23,6 +22,18 @@ Each class will consist of lecture/demonstration and lab time. In most cases stu
 
 ### Hardware, Software and Skills
 
-You will be working in Linux and Unix so bring your laptop. Learn More: [https://github.com/steven-king/j583/wiki/Environment-Setup](https://github.com/steven-king/j583/wiki/Environment-Setup)
-Learn new [IDE Komodo Edit](http://www.activestate.com/komodo-edit) (free) for editing Python, HTML and CSS.
-Understand how to use the Command Line
+You will be working in Linux and Unix so bring your laptop. Learn More here: [https://github.com/calebsmith/j583/wiki/Environment-Setup](https://github.com/calebsmith/j583/wiki/Environment-Setup)
+
+Understand how to use the Unix/Linux command line interface
+
+Understand version control and software collaboration tools such as git and GitHub.
+
+Understand the basics of computer programming in a beginner friendly, yet powerful language (Python)
+
+Understand data modeling and the use of SQL.
+
+Understand the programming of database enabled web applications with Django.
+
+
+
+

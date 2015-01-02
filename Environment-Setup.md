@@ -1,5 +1,11 @@
 You will need a Linux/Unix machine with Python 2.x
 
+You will also need a text editor. Most any will do. Here are some you might like:
+
+[IDE Komodo Edit](http://www.activestate.com/komodo-edit) (free)
+
+[Sublime Text](http://www.sublimetext.com/) (gratis for trial)
+
 ### Mac Users:
 Your machine comes with Terminal and Python Installed so there is nothing to add. You are ready to go. You need to make sure you have Admin rights to install new software.
 

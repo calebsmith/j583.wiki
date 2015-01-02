@@ -1,6 +1,15 @@
-# Syllabus
+# UNC School of Journalism - JOMC 583
+# Advanced Interactive Development
 
 Interactive data-driven applications and presentations are vital to this new era of journalism. The publishers from large newspaper to small non-profits are publishing more raw data and interactive infographics. This course will teach you how to acquire, analyze and present “big data” as well as some of the basic tools. The goal of this class, therefore, is to help you gain knowledge of both these aspects. You will examine and understand the value of multimedia in the journalism industry and begin to develop the skills to execute your ideas.
+
+## Prerequisites:
+
+JOMC 187 and department consent
+
+## Class Times:
+
+Monday/Wednesday 1:25-3:15 (Carroll - Rm 0059)
 
 ## Course Description:
 

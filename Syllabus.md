@@ -34,6 +34,8 @@ Understand data modeling and the use of SQL.
 
 Understand the programming of database enabled web applications with Django.
 
+### Grading and Assignments
 
+The grading rubric and course assignments are available here: [https://github.com/calebsmith/j583/wiki/Grading-Policy](https://github.com/calebsmith/j583/wiki/Grading-Policy)
 
 

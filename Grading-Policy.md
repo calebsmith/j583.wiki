@@ -1,4 +1,5 @@
 There are basic expectations that any supervisor or project manager would have for a project undertaken by a journalism programer. All of your assignments must meet the following minimum basic standards to be considered for a grade of “B” or better. The project must be:
+
 * completed according to the assignment specifications.
 * completed on time.
 * free of typographical, grammatical and mechanical errors.

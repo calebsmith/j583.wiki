@@ -39,17 +39,27 @@ Each class will consist of lecture/demonstration and lab time. In most cases stu
 
 You will be working in Linux and Unix so bring your laptop. Learn More here: [https://github.com/calebsmith/j583/wiki/Environment-Setup](https://github.com/calebsmith/j583/wiki/Environment-Setup)
 
+## Values and Competencies of this Course
+
+* Understand concepts and apply theories in the use and presentation of images and information;
+
+* Demonstrate an understanding of professional ethical principles and work ethically in pursuit of truth, accuracy, fairness and diversity;
+
+* Think critically, creatively and independently;
+
+* Apply tools and technologies appropriate for the communications professions in which they work.
+
 ## Skill Focuses
 
-Understand how to use the Unix/Linux command line interface
+* Understand how to use the Unix/Linux command line interface
 
-Understand version control and software collaboration tools such as git and GitHub.
+* Understand version control and software collaboration tools such as git and GitHub.
 
-Understand the basics of computer programming in a beginner friendly, yet powerful language (Python)
+* Understand the basics of computer programming in a beginner friendly, yet powerful language (Python)
 
-Understand data modeling and the use of SQL.
+* Understand data modeling and the use of SQL.
 
-Understand the programming of database enabled web applications with Django.
+* Understand the programming of database enabled web applications with Django.
 
 ## Grading and Assignments
 

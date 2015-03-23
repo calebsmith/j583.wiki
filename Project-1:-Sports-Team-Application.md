@@ -44,4 +44,5 @@ Originality, creativity and interactivity highly encouraged and expected. For ex
 
 Previous students estimate more than 40 hours of work to complete this project.
 
+For a step-by-step set of general directions, on what to do when, see: bit.ly/django-sportsapp-steps
 ### Due Monday March 30th 2015 at 11:59pm 

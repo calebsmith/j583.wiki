@@ -16,3 +16,9 @@ Does someone have a "most commonly used" list?
 
 Mine would be:
     pwd, cd, ls, cat
+
+
+
+
+Thoughts on sports App and final project:
+https://gist.github.com/calebsmith/d523cce86e6f68413835

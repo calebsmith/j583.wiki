@@ -22,3 +22,6 @@ Mine would be:
 
 Thoughts on sports App and final project:
 https://gist.github.com/calebsmith/d523cce86e6f68413835
+
+A git cheat sheet:
+https://gist.github.com/calebsmith/0d6858ac52f57509e97a

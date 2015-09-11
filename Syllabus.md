@@ -5,7 +5,7 @@ Interactive data-driven applications and presentations are vital to this new era
 
 ## Prerequisites:
 
-JOMC 187 and department consent
+JOMC 586 or department consent
 
 ## Class Times:
 
